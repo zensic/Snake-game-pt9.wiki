@@ -21,6 +21,10 @@ Interface when player loses
 # Changelog
 All important changes done to the source code will be documented here.
 
+## 27 May 2020
+### Changed
+* Added text art to improve the main menu interface
+
 ## 20 May 2020
 ### Added
 * Love shape "♥♥" symbol
