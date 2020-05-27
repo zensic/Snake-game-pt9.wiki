@@ -24,6 +24,7 @@ All important changes done to the source code will be documented here.
 ## 27 May 2020
 ### Changed
 * Added text art to improve the main menu interface
+* Added timer to record time used by the player for each game
 
 ## 20 May 2020
 ### Added
