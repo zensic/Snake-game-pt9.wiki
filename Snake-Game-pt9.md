@@ -22,7 +22,7 @@ Interface when player loses
 All important changes done to the source code will be documented here.
 
 ## 27 May 2020
-### Changed
+### Added
 * Added text art to improve the main menu interface.
 * Added timer to record the time where the player stays alive for each game.
 
