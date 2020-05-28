@@ -5,7 +5,7 @@ The player controls the snake object on a plane. The snake has a fixed length, t
 # Instructions
 1. Move the snake using arrow keys.
 2. Avoid colliding with the obstacle "="
-3. Eat the food "@" using the snake head ">" to gain the snake length "*"
+3. Eat the food "@" using the snake's head ">" to gain the snake length "*"
 
 # Game Interface
 ![img1](https://github.com/Alvin101210282/Pass-Task-4.1-Snakegame/blob/master/Capture.PNG)
@@ -23,12 +23,12 @@ All important changes done to the source code will be documented here.
 
 ## 27 May 2020
 ### Changed
-* Added text art to improve the main menu interface
-* Added timer to record time used by the player for each game
+* Added text art to improve the main menu interface.
+* Added timer to record the time where the player stays alive for each game.
 
 ## 20 May 2020
 ### Added
-* Love shape "♥♥" symbol
+* Love "♥♥" symbol to the food.
 * Added 1 more food object next to previous food object on spawn.
 
 ### Changed
@@ -38,22 +38,26 @@ All important changes done to the source code will be documented here.
 
 ## 1 May 2020
 ### Added
-* Added main menu
-* Added difficulty system
+* Added main menu.
+* Added difficulty system.
+* Added instructions to main menu.
+
+### Changed
+* Food now spawns randomly using different symbols and gives different values respectively when eaten.
 
 ## 28 April 2020
 ### Added
-* Input output of player name
-* Read and update the score history
+* Prompts for player's name at the start of the game.
+* Read and update the score history.
 ### Changed
-* Fix bugs on scoreboard
+* Fix bugs on the scoreboard.
 
 ## 23 April 2020
 ### Added
 * Scoreboard at the top of the program, when the program starts running
 * Winning requirement of the game; to achieve a snake length of 15
 * Records the score of the user in a plain text file
-* Background music with a wav file.
+* Background music with a .wav file.
 
 ### Changed
 * Food relocation rate had been slowed down to 12000 milliseconds.
